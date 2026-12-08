@@ -1,0 +1,15 @@
+# Build outputs & intermediate artifacts
+dist/
+build_out/
+intermediate/
+*.o
+*.obj
+*.def
+*.a
+*.exe
+*.dll
+*.zip
+__pycache__/
+*.pyc
+src/shell_payload.h
+src/payload_data.h
